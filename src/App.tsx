@@ -57,6 +57,9 @@ const formatDetail = (detail: string, binderType: BinderType) => {
     if (detail === "'Caligo Pt.2' POP-UP in THE HYUNDAI SEOUL") {
       return "'Caligo Pt.2'\nPOP-UP in\nTHE HYUNDAI\nSEOUL";
     }
+    if (detail === 'YOUTUBE SHOPPING') {
+      return 'YOUTUBE\nSHOPPING';
+    }
   } else {
     // A4_10 (Wider layout)
     if (detail === 'WEVERSE SHOP JP / UNIVERSAL MUSIC STORE JP') {
