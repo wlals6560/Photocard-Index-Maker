@@ -31,6 +31,7 @@ const TYPE_COLORS: Record<string, string> = {
   'INVENTORY': 'text-[#7C3AED]',
   'ID PASS': 'text-[#2563EB]',
   'POCA ALBUM': 'text-[#94A3B8]',
+  'ALL ALBUM': 'bg-clip-text text-transparent bg-gradient-to-r from-[#E31C1C] via-[#7C3AED] to-[#2563EB]',
   'BENEFIT': 'text-[#ef4444]',
   'LUCKY DRAW': 'text-[#ec4899]',
 };
@@ -59,6 +60,12 @@ const formatDetail = (detail: string, binderType: BinderType) => {
     }
     if (detail === 'YOUTUBE SHOPPING') {
       return 'YOUTUBE\nSHOPPING';
+    }
+    if (detail === 'Asterum 433-10') {
+      return 'Asterum\n433-10';
+    }
+    if (detail === 'Asterum 433-10 (길보드)') {
+      return 'Asterum\n433-10\n(길보드)';
     }
   } else {
     // A4_10 (Wider layout)
@@ -112,7 +119,7 @@ const IndexCard = ({ pc, config, binderType }: { pc: Photocard; config: any; bin
     >
       <div style={{ 
         width: '100%', 
-        marginBottom: binderType === 'A5_5' ? '4mm' : (isPopUp ? '3mm' : '1mm') 
+        marginBottom: binderType === 'A5_5' ? '4mm' : '1mm' 
       }}>
         <p style={{ 
           fontSize: '7.5pt', 
@@ -137,7 +144,8 @@ const IndexCard = ({ pc, config, binderType }: { pc: Photocard; config: any; bin
             lineHeight: '1.4', 
             textTransform: 'uppercase',
             margin: `0 0 ${hasDetail ? '3mm' : '0'} 0`,
-            padding: '0.5mm 0'
+            padding: '0.5mm 0',
+            width: 'fit-content'
           }}>
             {pc.albumType}
           </p>

@@ -46,8 +46,11 @@ export const INITIAL_PHOTOCARDS: Omit<Photocard, 'id'>[] = [
   { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'ID PASS', pcType: 'BENEFIT', detail: 'ANIMATE' },
   { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'POCA ALBUM', pcType: 'LUCKY DRAW', detail: 'KTOWN4U' },
   { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'POCA ALBUM', pcType: 'SPECIAL MENU', detail: 'KTOWN4U' },
-  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: '-', pcType: 'LUCKY DRAW', detail: "'Caligo Pt.2' POP-UP in THE HYUNDAI SEOUL" },
+  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'ALL ALBUM', pcType: 'LUCKY DRAW', detail: "'Caligo Pt.2' POP-UP in THE HYUNDAI SEOUL" },
   { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'INVENTORY', pcType: 'BENEFIT', detail: 'WITHMUU' },
-  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: '-', pcType: 'BENEFIT', detail: 'YOUTUBE SHOPPING' },
+  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'ALL ALBUM', pcType: 'BENEFIT', detail: 'YOUTUBE SHOPPING' },
   { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'POCA ALBUM', pcType: 'BENEFIT', detail: 'VLAST SHOP 2차' },
+  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'ALL ALBUM', pcType: 'LUCKY DRAW', detail: 'Asterum 433-10' },
+  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'POCA ALBUM', pcType: 'LUCKY DRAW', detail: 'Asterum 433-10 (길보드)' },
+  { artist: 'PLAVE', album: "4th Mini Album 'Caligo Pt.2'", albumType: 'PHOTOBOOK', pcType: 'BENEFIT', detail: 'BUFFZ!' },
 ];
